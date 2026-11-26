@@ -48,3 +48,7 @@ email:
       password-hash: SHA-256
       permission-mask: NONE
       owner-password: test
+  result:
+    success-topic: send-target-success-result
+    fail-topic: send-target-fail-result
+    retry-topic: send-target-retry-result
