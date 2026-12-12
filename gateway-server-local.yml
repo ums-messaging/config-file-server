@@ -46,7 +46,10 @@ management:
   endpoints:
     web:
       exposure:
-        include: "*"
+        include: health,info,gateway,metrics,prometheus
+  metrics:
+    enable:
+      reactor.netty: true
   endpoint:
     gateway:
       access: unrestricted
