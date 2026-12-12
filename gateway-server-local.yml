@@ -11,26 +11,26 @@ spring:
   cloud:
     gateway:
       server:
-        webmvc:
-          routes:
-            - id: schedule-service
-              uri: lb://SCHEDULE-SERVICE
-              predicates:
-                - Path=/schedule-service/**
-              filters:
-                - StripPrefix=1
-            - id: message-orchestration
-              uri: lb://MESSAGE-ORCHESTRATION
-              predicates:
-                - Path=/message-orchestration/**
-              filters:
-                - StripPrefix=1
-            - id: email-message-service
-              uri: lb://EMAIL-MESSAGE-SERVICE
-              predicates:
-                - Path=/email-message-service/**
-              filters:
-                - StripPrefix=1
+        webflux:
+            routes:
+              - id: schedule-service
+                uri: lb://SCHEDULE-SERVICE
+                predicates:
+                  - Path=/schedule-service/**
+                filters:
+                  - StripPrefix=1
+              - id: message-orchestration
+                uri: lb://MESSAGE-ORCHESTRATION
+                predicates:
+                  - Path=/message-orchestration/**
+                filters:
+                  - StripPrefix=1
+              - id: email-message-service
+                uri: lb://EMAIL-MESSAGE-SERVICE
+                predicates:
+                  - Path=/email-message-service/**
+                filters:
+                  - StripPrefix=1
 management:
   info:
     java:
