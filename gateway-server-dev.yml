@@ -54,7 +54,7 @@ management:
     gateway:
       access: unrestricted
     shutdown:
-      access: unrestricted
+      access: none
     health:
       show-details: always
     env:
