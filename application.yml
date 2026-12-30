@@ -1,4 +1,14 @@
 spring:
+  cloud:
+    bus:
+      enable: true
+      refresh:
+        enabled: true
+      destination: springCloudBus
+    stream:
+      kafka:
+        binder:
+          brokers: kafka:9092
   kafka:
     bootstrap-servers: kafka:${KAFKA_PORT:9092}
     producer:
@@ -8,3 +18,10 @@ spring:
       group-id: test-group
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
       value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+logging:
+  level:
+    org.springframework.cloud.bus: DEBUG
+    org.springframework.cloud.context.refresh: DEBUG
+    org.springframework.cloud.context.scope: DEBUG
+    org.springframework.cloud.config.client: DEBUG
+    org.springframework.cloud.stream: DEBUG
