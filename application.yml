@@ -1,7 +1,7 @@
 spring:
   cloud:
     bus:
-      enable: true
+      enabled: true
       refresh:
         enabled: true
       destination: springCloudBus
