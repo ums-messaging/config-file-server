@@ -28,7 +28,7 @@ send:
       bucket: ums-proj-bucket-01
       dir: request/upload
       file-limit-size: 100000000
-      batch-size: 200
+      batch-size: 500
     channel:
       email:
         topic: email-send-target-request
